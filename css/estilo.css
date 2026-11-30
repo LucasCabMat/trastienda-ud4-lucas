@@ -22,3 +22,41 @@ a:hover {
   color: #004499;
   text-decoration: underline;
 }
+
+nav a[aria-current="page"] {
+  font-weight: bold;
+}
+
+nav a:not([aria-current="page"]) {
+  color:grey;
+}
+
+nav a:hover {
+  color: #1e293b;
+}
+
+nav a:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+h2 + .card {
+  color: red;
+}
+
+.badge {
+  color: green;
+}
+
+.badge:empty {
+  display: none;
+}
+
+article:has(.badge:not(:empty)){
+  border-color: #2563eb;
+}
+
+button[aria-label] {
+  color: black;
+}
+
